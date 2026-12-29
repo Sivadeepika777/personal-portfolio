@@ -9,11 +9,14 @@ A zero-dependency static developer portfolio built with semantic HTML5, modern C
 - `assets/images/` — Portfolio artwork images
 - `vercel.json` — Direct Vercel static hosting configuration (no build step)
 
-## Deploy on Vercel (Zero Build Step)
-1. Push these files to a GitHub repository (or drag-and-drop the extracted ZIP folder into Vercel).
-2. Set **Framework Preset** to `Other`.
-3. Leave **Build Command** empty and **Output Directory** as `.` (project root).
-4. Click **Deploy**.
+## 🌐 Live Portfolio
+
+My personal portfolio website is now live!
+
+🚀 **Visit My Portfolio:**  
+https://personal-portfolio-swart-two-46.vercel.app/
+
+Built with HTML, CSS, and JavaScript. Deployed using Vercel.
 
 ## Customization
 - Update project repository links by setting `githubUrl` inside `PROJECTS_DATA` in `script.js`.
